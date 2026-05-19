@@ -13,10 +13,15 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="bg-blobs" aria-hidden="true">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="blob blob-3"></div>
+    <div class="bg-scene" aria-hidden="true">
+      <svg class="mountains-svg" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+        <path class="mtn-far"  d="M-10,600 L-10,340 C60,310 120,280 200,250 C280,220 330,240 400,220 C470,200 530,170 610,160 C690,150 740,180 810,165 C880,150 940,130 1010,148 C1080,166 1130,190 1200,205 C1270,220 1380,275 1450,300 L1450,600 Z"/>
+        <path class="mtn-mid"  d="M-10,600 L-10,440 C70,400 150,415 230,375 C310,335 360,355 440,320 C520,285 590,270 665,298 C740,326 790,345 860,312 C930,279 1005,258 1080,285 C1155,312 1230,305 1310,355 C1370,390 1415,425 1450,445 L1450,600 Z"/>
+        <path class="mtn-near" d="M-10,600 L-10,530 C80,475 170,495 255,455 C340,415 395,438 475,408 C555,378 640,398 715,383 C790,368 875,403 955,388 C1035,373 1115,405 1200,440 C1285,472 1380,507 1450,522 L1450,600 Z"/>
+      </svg>
+      <div class="horizon-glow"></div>
+      <div class="fog-mid"></div>
+      <div class="fog-bottom"></div>
     </div>
 
     <main class="container">

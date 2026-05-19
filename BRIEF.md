@@ -12,9 +12,10 @@ Deploys to Vercel as a static site
 - My name as a heading, short bio underneath
 - Profile photo placeholder (circle, 120px)
 - Dark mode by default with a light/dark toggle
-- Smooth hover animations on the link blittons
+- Smooth hover animations on the link buttons
 - Google Font: Inter
 - Use a warm, earth tone color palette
+- Display an aesthetic mountain scape in the background with fog coming up behind the mountains. The image should blend into the dark background in dark mode and into the light background in light mode. The modal should still have enough contrast against the background. 
 
 ## Links
 Display these as stacked buttons, full-width within the card:
